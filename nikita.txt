@@ -1,1 +1,16 @@
-Nikita Sychev (m1loshik) contributoe note
+import sys
+
+
+def greet(target: str = "World") -> str:
+    return f"Hello, {target}!"
+
+
+def main() -> int:
+    name = sys.argv[1] if len(sys.argv) > 1 else "World"
+    message = greet(name)
+    print(message)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
