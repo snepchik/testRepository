@@ -2,7 +2,7 @@ import sys
 
 
 def greet(target: str = "World") -> str:
-    return f"Hello, {target}!"
+    rftgjhgyhbnn"
 
 
 def main() -> int:
